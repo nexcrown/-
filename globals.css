@@ -1,0 +1,2 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{color-scheme:dark}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#08050f;color:#fff;font-family:Arial,Helvetica,sans-serif}.hero-grid{background-image:linear-gradient(rgba(8,5,15,.25),#08050f 95%),radial-gradient(ellipse at 70% 25%,rgba(112,40,217,.42),transparent 48%),radial-gradient(ellipse at 10% 75%,rgba(67,20,120,.28),transparent 40%)}.poster{min-height:150px}
