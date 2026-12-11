@@ -1,2 +1,0 @@
-import { NextResponse } from 'next/server';
-export async function GET(){return NextResponse.json({ok:true,service:'nex-crown-web',supabaseConfigured:Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL&&process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY),videoProviderConfigured:Boolean(process.env.VIDEO_PROVIDER_TOKEN_ID&&process.env.VIDEO_PROVIDER_TOKEN_SECRET),footballProviderConfigured:Boolean(process.env.FOOTBALL_DATA_API_KEY),paymentsConfigured:Boolean(process.env.PAYSTACK_SECRET_KEY||process.env.FLUTTERWAVE_SECRET_KEY)});}
