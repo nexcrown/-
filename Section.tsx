@@ -1,0 +1,2 @@
+import Link from "next/link"; import type {ReactNode} from "react";
+export default function Section({title,href,children,eyebrow}:{title:string;href?:string;children:ReactNode;eyebrow?:string}){return <section className="section"><div className="section-heading"><div>{eyebrow&&<span className="eyebrow">{eyebrow}</span>}<h2>{title}</h2></div>{href&&<Link href={href} className="text-link">Explore all ↗</Link>}</div>{children}</section>}

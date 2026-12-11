@@ -1,0 +1,2 @@
+import type {Match} from "@/types/content"; import Link from "next/link";
+export default function MatchCard({match}:{match:Match}){return <Link href="/football" className="match-card"><div className="match-top"><span>{match.competition}</span><span className={match.status==="LIVE"?"live-pill":"status-pill"}>{match.status}</span></div><div className="teams"><b>{match.home}</b><span className="versus">{match.score||"VS"}</span><b>{match.away}</b></div><div className="match-time">{match.kickoff}</div></Link>}
